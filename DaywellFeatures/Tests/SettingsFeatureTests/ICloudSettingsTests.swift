@@ -37,13 +37,13 @@ struct ICloudSettingsTests {
             $0.lastConfirmedSync = date
             $0.iCloudDataRevision = 1
         }
-        await store.receive(\.iCloudDataChanged)
+        await store.receive(\.delegate.iCloudDataChanged)
         await store.send(.iCloudStatusChanged(.init(status: .signedOut, dataRevision: 2))) {
             $0.iCloudStatus = .signedOut
             $0.lastConfirmedSync = nil
             $0.iCloudDataRevision = 2
         }
-        await store.receive(\.iCloudDataChanged)
+        await store.receive(\.delegate.iCloudDataChanged)
     }
 
     @Test func repeatedTapsDoNotStartOverlappingChecks() async {

@@ -7,7 +7,7 @@ Data stored on your devices
 Daywell stores Habits, their occurrences, and settings in the app’s local container.
 
 iCloud
-When iCloud is enabled for Daywell, the app uses Apple CloudKit to synchronize your habits, their occurrences, and settings through your private iCloud database.
+When iCloud is enabled for Daywell, the app uses Apple CloudKit to synchronize your habits and their occurrences.
 You can manage Daywell's access to iCloud through your device's iCloud settings.
 Apple processes iCloud data under its own terms and privacy policy. The developer does not use this data for advertising, analytics, or profiling.
 

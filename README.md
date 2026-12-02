@@ -5,9 +5,11 @@
 </div>
 
 
-## TestFlight
+## App Store & TestFlight
 
-This app is published on TestFlight! Check it out - https://testflight.apple.com/join/CT3uFKDJ.
+This app is published on both App Store and TestFlight! Check it out:
+1. App Store - https://apps.apple.com/us/app/daywell-habit-tracker/id6831308926
+2. TestFlight - https://testflight.apple.com/join/CT3uFKDJ
 
 
 ## Tools
@@ -86,7 +88,7 @@ flowchart TD
     Tasks --> Core
     Statistics --> Core
     Settings --> Core
-    Root --> DesignSystem
+    Root --> Core
     subgraph Core[DaywellCore]
         Persistence --> Domain
         Clients --> Domain
